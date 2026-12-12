@@ -1,0 +1,29 @@
+# Environment and local configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Build and dependency outputs
+node_modules/
+target/
+build/
+dist/
+out/
+
+# IDE metadata
+.idea/
+.vscode/
+*.iml
+
+# Compiled and temporary files
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.tmp
+
+# OS metadata
+.DS_Store
+Thumbs.db
